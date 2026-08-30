@@ -25,6 +25,12 @@ This keeps the package private and versioned while referencing the GitHub source
 ## Import
 
 ```python
+import simulation_engine
 from simulation_engine import SimulationEngine, World, Entity
+
 print(simulation_engine.__version__)
 ```
+
+## License
+
+This project is released under the MIT license.

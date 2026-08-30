@@ -8,10 +8,21 @@ version = "0.1.0"
 description = "Private local simulation engine for internal game projects"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "Proprietary" }
+license = { text = "MIT" }
 authors = [
   { name = "Local Workspace" }
 ]
+keywords = ["simulation", "game-engine", "private-package"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/PATHAKABHISHEK/game_simulation_engine"
+Repository = "https://github.com/PATHAKABHISHEK/game_simulation_engine.git"
 
 [tool.setuptools]
 include-package-data = true
