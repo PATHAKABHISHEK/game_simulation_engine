@@ -1,0 +1,28 @@
+Metadata-Version: 2.4
+Name: simulation-engine-private
+Version: 0.1.0
+Summary: Private local simulation engine for internal game projects
+Author: Local Workspace
+License: Proprietary
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+
+# Simulation Engine
+
+Private local package for a generic simulation engine.
+
+## Install locally in editable mode
+
+From this project root:
+
+```bash
+python -m pip install -e .
+```
+
+This installs the package as a private local dependency without publishing it publicly.
+
+## Import
+
+```python
+from simulation_engine import SimulationEngine, World, Entity
+```
